@@ -1,0 +1,54 @@
+@charset "utf-8";
+
+* {box-sizing: border-box;}
+a{text-decoration: none;}
+
+h1 img{width:100%;}
+h1{margin:70px 0;width:30%;margin-right:auto;margin-left:auto;}
+
+#menu {width:100%;}
+#menu ul{display: flex;width:70%;justify-content: space-between;margin:40px auto;height: 30px; line-height: 30px;}
+#menu ul li a{color:#000; font-size:25px;}
+#menu img{width:100%;}
+
+#best{width:90%;margin-right:auto;margin-left:auto;}
+h2{font-size: 40px; text-align: center;margin:50px 0;}
+.pro {display: flex;width:100%;justify-content: space-between;}
+
+.best1{border:1px solid #000;padding: 20px;}
+.best1 img{width:350px;}
+.thums li{text-align: center;margin:10px 0 0;font-size:20px; color:#888}
+.thums p{text-align: center;}
+.thums li.mon{font-size:25px; font-weight: bold; color:#000;}
+
+.go li a{color: #888;height: 40px; line-height: 40px;display: block;border-radius: 30px;border:1px solid #888 ;}
+.go li a:hover{color: #fff;background: #888; font-weight: bold;}
+
+.about li{width:50%;text-align: center;margin: 20px auto;font-size:20px; color: #888;}
+
+
+.card{display: flex;width:90%;margin:0 auto;}
+.card1{width:25%;}
+.card1 img{width:100%;}
+.card1 h3{margin:10px auto;text-align: center;}
+.card1 ul{width:90%;margin: 10px auto;text-align: center;}
+.card1 li.sub{margin: 20px 0;color: #888;}
+
+.insta{width:70%; margin: 0 auto;}
+.insta ul{display: flex;flex-wrap: wrap;}
+.insta li{width:20%;}
+.insta li img{width:100%;}
+
+
+#footer{width:80%;margin:5rem auto;display: flex;justify-content: space-between;}
+h4 img{width:60%;}
+
+.f1{display: flex;}
+.f1 li{padding:0 15px;border-right:1px solid #888;margin-bottom: 10px;}
+.f1 li a{color: #888;}
+.f1 li:first-child {border-left:1px solid #888;}
+
+.footer1 span{color:#c2c2c2; padding:10px 20px 0 0;}
+
+.f2{display: flex;}
+.f2 img{width:50%;}

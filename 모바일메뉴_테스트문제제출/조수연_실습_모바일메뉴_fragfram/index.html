@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프래그팜</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/header.css">
+</head>
+<body>
+<header>
+    
+    <h1 class="logo"><a href="#">FRAGFARM</a></h1>
+    <nav class="header__gnb">
+    <button id="header-menu" class="header__menu" aria-label="메인 메뉴">
+        <!-- 버튼에 추가 aria-expanded="false" -->
+        <!-- <svg viewBox="0 0 23 20" width="23" height="20" aria-hidden="true"></svg>    -->
+        <img src="assets/icons/menu--closed.svg" alt="" aria-hidden="true">
+        <img src="assets/icons/menu--open.svg" alt="" aria-hidden="true">
+    </button>
+    <ul class="gnb__list">
+        <li class="gnb__item">
+            <a class="gnb__link" href="#">about us</a>
+        </li>
+        <li class="gnb__item">
+            <a class="gnb__link" href="#">SHOP</a>
+        </li>
+        <li class="gnb__item">
+            <a class="gnb__link" href="#">review</a>
+        </li>
+        <li class="gnb__item gnb__item--has-sub">
+            <button class="gnb__toggle" type="button" >
+                <!-- 버튼에 추가 aria-expanded="false" aria-controls="submenu-season" -->
+                season book
+                <img src="assets/icons/expand.svg" alt="" aria-hidden="true">
+            </button>
+            <ul id="submenu-season" class="gnb__sublist">
+                <!-- id="submenu-season" -->
+                <li class="gnb__subitem">
+                    <a class="gnb__link gnb__sublink" href="#">
+                        2025 S/S Sentimental Rose
+                    </a>
+                </li>
+            </ul>
+        </li>
+        <li class="gnb__item gnb__item--has-sub">
+            <button class="gnb__toggle" type="button">
+                <!-- 버튼에 추가 aria-expanded="false" aria-controls="submenu-cs" -->
+                customer service
+                <img src="assets/icons/expand.svg" alt="" aria-hidden="true">
+            </button>
+            <ul id="submenu-cs" class="gnb__sublist">
+                <!-- id="submenu-cs" -->
+                <li class="gnb__subitem">
+                    <a class="gnb__link gnb__sublink" href="#">
+                        QnA
+                    </a>
+                </li>
+                <li class="gnb__subitem">
+                    <a class="gnb__link gnb__sublink" href="#">
+                        my page
+                    </a>
+                </li>
+            </ul>
+        </li>
+        <li class="gnb__instagram">
+            <a class="instagram" href="#" aria-label="인스타그램">
+            <img src="assets/icons/instagram.svg" alt="" aria-hidden="true">
+            </a>   
+        </li>
+        <li class="gnb__search">
+            <form class="search" role="search">
+            <label class="search__label visually-hidden" for="q">What are you looking for?</label>
+            <div class="search__bar">
+                <input class="search__input" type="search" name="q" id="q" placeholder="What are you looking for?">
+                <button class="search__button" type="submit" aria-label="검색">
+                    <img src="assets/icons/search.svg" alt="" aria-hidden="true">
+                </button>
+            </div>
+            </form>    
+        </li>
+    </ul>
+    </nav>
+    <div class="header__actions">
+        <a class="login" aria-label="로그인" href="#">
+            <img src="assets/icons/login.svg" alt="" aria-hidden="true"></a>
+        <a class="cart" aria-label="장바구니" href="#" >
+            <img src="assets/icons/cart.svg" alt="" aria-hidden="true">
+            <span class="cart__badge">2</span>
+        </a>
+    </div>
+</header>
+</body>
+</html>

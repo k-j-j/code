@@ -1,0 +1,171 @@
+@charset "utf-8";
+
+/* =========================
+   HEADER STRUCTURE
+========================= */
+
+/* header 전체 */
+header {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10000;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    height: 4rem;
+
+    padding: 1rem 1.5rem;
+
+    background: #fff;
+}
+.header__gnb {
+    display: flex;
+    align-items:center;
+    justify-content:flex-start;
+    order: 1;
+    flex: 1;
+    height: 100%;
+}
+.logo {
+    order: 2; 
+    margin: 0 auto;
+}
+.header__actions {
+    display: flex;
+    order: 3;
+    flex: 1;
+    justify-content: flex-end;
+}
+
+/* 로고 */
+.logo {
+    font-family: Mosseta;
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+.logo a {
+    padding: 0.5rem;
+}
+
+/* 메뉴 버튼 */
+.header__menu {
+    padding: 0.5rem;
+}
+.header__menu img:last-child {
+    display: none;
+}
+
+/* 사용자 액션 */
+.login {
+    padding: 0.5rem;
+}
+.cart {
+    display: inline-flex;
+    position: relative;
+    align-items: center; 
+    flex: 0 0 auto;
+    
+    padding: 0.5rem;
+}
+.cart__badge {
+    position: absolute;
+    top: 0.85rem;
+    right: 0.25rem;
+    font-size: 0.7rem;
+    color: #000;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+/* 메뉴 서랍 열기 
+.header__gnb .gnb__list {
+  display: none;
+} */
+
+/* 메인 메뉴 */
+.gnb__list {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    height: 100vh;
+    
+    flex-direction: column;
+    gap: 1.7rem;
+
+    width: 80%;
+    padding: 1.5rem;
+
+    background: #fff;
+}
+.gnb__link, .gnb__sublink {
+    padding: 0.5rem;
+}
+.gnb__item--has-sub {
+    padding: 0 0.5rem;
+}
+/* 메뉴 토글 */
+.gnb__toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+}
+
+/* 서브 메뉴 */
+
+/* 서브 메뉴 열기 
+.header__gnb .gnb__sublist {
+  display: none;
+} */
+
+.gnb__sublist {
+    display: flex;
+    flex-direction: column;
+    gap: 1.7rem;
+
+    padding-top: 1.5rem;
+    padding-left: 0.5rem;
+}
+
+/* 인스타그램 */
+.instagram {
+    display: inline-flex;
+    width: fit-content;
+    padding: 0.5rem;
+}
+
+/* 검색 기본 레이아웃 */
+.search__button {
+    padding: 0.5rem;
+}
+
+/* 검색바 한 줄 정렬 */
+.search__bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    
+    height: fit-content;
+}
+
+/* 인풋 영역 */
+.search__input {
+    flex: 0.6;
+    /* css에서는 placeholder 길이 만큼만 늘어나게는 못함 */
+    min-width: 0;
+
+    border-bottom: 1px solid #888;
+    text-align: center;
+}
+.search__input::placeholder {
+    color: #cccccc;
+}

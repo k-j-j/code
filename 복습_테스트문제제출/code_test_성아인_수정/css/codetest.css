@@ -1,0 +1,55 @@
+@charset "utf-8";
+
+* {box-sizing: border-box;text-decoration: none;}
+#header{width: 100%;}
+.head{display: flex;justify-content: center;padding: 50px; border-bottom: 1px solid gray;}
+
+#menu{width: 60%;margin: 0 auto;}
+#menu ul{display: flex;}
+#menu ul li{padding: 20px 50px;}
+#menu a{font-size: 20px;color: black;}
+
+#section{width: 100%; }
+#section h2{font-size: 30px; text-align: center; padding: 80px;}
+.list{display: flex; gap: 10px; line-height: 60px;width: 60%;margin: 0 auto;justify-content: center;} 
+.list ul li{font-size: 20px;text-align: center; color: gray;align-items: center;}
+.price{font-size: 30px;font-weight: bold; color: black;}
+.button{color: gray;border:1px solid gray ;border-radius: 40px;padding: 15px; font-weight: bold;}
+.button:hover{color: white;background: gray;}
+.list .product1, .product2, .product3, .product4{border: 1px solid gray;padding: 50px; }
+
+#article h2{font-size: 40px;text-align: center;}
+#article ul{text-align: center;}
+#article ul li{color: gray;font-size: 20px;}
+#article .ma{padding-top: 30px;}
+#article .ma2{padding-bottom:30px}
+
+#banner{width: 100%;padding-top: 200px;}
+#banner ul{display: flex;}
+#banner ul li{text-align: center;background: lightgoldenrodyellow; }
+#banner span {display: block;}
+#banner .p1{font-size:25px; font-weight:  bold;}
+#banner .p2{padding-top: 25px; font-size: 15px;}
+#banner .p3{padding-bottom: 25px; font-size: 15px;}
+#banner .p4{color: gray;font-size: 13px;padding-bottom: 30px;}
+
+#insta{ padding-top: 50px;}
+#insta ul {width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; }
+
+
+#footer{width: 100%;display: flex;justify-content: space-between;margin: 100px auto;}
+.footbox{display: flex;justify-content: space-between;width: 30%;}
+.foot1{margin: 0 2rem;width: 20%;}
+.foot2{margin: 0 2rem; width: 60%;}
+.foot3{margin: 0 2rem; width: 20%;}
+.foot2 ul {display: flex;}
+.foot2 ul li a{font-size: 15px; padding-left:30px; padding-right: 30 px;margin-left: 0;}
+.foot2 .f1 a{margin-right: 30px;}
+.foot2 ul{display: flex;flex-wrap: wrap;}
+.f1 li a { color: gray;font-weight: bold;border-left: 3px solid gray;}
+.f1 .ff {border-right: 3px solid gray;}
+.f2{color:lightslategray; line-height: 30px;margin-top: 30px;}
+.f3{color: lightslategray;margin-top: 40px;}
+.foot3 ul{display: flex;}
+.foot3 ul li{margin: 0 15px;}
+.foot3 img{width:50px;}

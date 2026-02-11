@@ -1,0 +1,150 @@
+@charset "utf-8";
+
+* {box-sizing: border-box;}
+a {text-decoration: none; color: #131313;}
+body {font-size: 0.8rem; width: 100%; max-width: px; margin: 0 auto;}
+/* ===== HEADER ===== */
+#header {width: 100%;background: #fff; border-bottom: none;}
+
+/* 헤더 전체 랩 */
+.head {width: 1200px;margin: 0 auto;padding: 30px 0 20px;
+       display: flex;flex-direction: column;align-items: center;}
+#header a:active{text-decoration: none;}
+/* 로고 */
+.head h1 {margin-bottom: 8px;}
+.head h1 img {width: 400px;display: block}
+/* 로고 아래 서브 텍스트 */
+.head::after {font-size: 12px;color: #777;margin-top: 6px;}
+/* ===== NAV ===== */
+#menu {width: 100%;margin-top: 25px;border-top: none;
+       padding-top: 18px;}
+#menu ul {display: flex; justify-content: center;}
+#menu ul li {margin: 0 22px;}
+#menu ul li a {font-size: 20px;font-weight: 600;font: "돋움";
+               color: #111;letter-spacing: 0.5px;text-decoration: none;}
+
+#mein img {width: 100%;}
+/* hover */
+#mnu ul li a:hover {color: #888;}
+/* Best Products 전체 */
+#section {width: 1200px;margin: 100px auto;text-align: center;}
+#section .price {font-style: normal;   /* ⭐ 기울기 제거 */
+                 font-weight: 700;     /* 가격은 더 굵게 */
+                 color: #000;          /* 검정색 */}
+#section h2 {font-size: 30px;margin-bottom: 50px;}
+/* 상품 리스트 */
+#section .list ul {display: flex;justify-content: space-between;}
+/* 카드 박스 */
+#section .list ul li {width: 270px;border: 1px solid #999;
+                      padding: 25px 15px 30px;}
+/* 이미지 */
+#section .thum img {width: 100%;height: 240px;
+                    object-fit: contain;margin-bottom: 20px;}
+/* 카테고리 */
+#section .cate {font-size: 12px;color: #777;
+                display: block;margin-bottom: 6px;}
+/* 상품명 */
+#section .name {font-size: 14px;color: #777;
+                display: block;margin-bottom: 4px;}
+#section .eng {font-size: 12px;color: #777;
+               display: block;margin-bottom: 12px;}
+/* 가격 */
+#section .price {font-size: 16px;font-weight: bold;
+                 display: block;margin-bottom: 18px;}
+/* 버튼 */
+#section .btn {display: inline-block;padding: 8px 22px;
+               border: 1px solid #ccc;border-radius: 20px;
+               font-size: 12px;color: #777;}
+#section .btn:hover {background: gray;color: #fff;}
+/* ===== FEATURE (브랜드 설명 큰 영역) ===== */
+#feature {width: 100%;background: #fafafa;padding: 120px 0;
+          text-align: center;margin: 1rem 0 3rem;
+          font:bold 14px "돋움";}
+#feature ul {width: 1200px;margin: 0 auto;}
+#feature li {text-align: center;}
+#feature li img {width: 100%;max-width: 1200px;
+                 margin-bottom: 40px;}
+#feature li strong {display: block;font-size: 20px;
+                    margin-bottom: 20px;}
+#feature li p {font-size: 14px;line-height: 1.8;color: #555;
+               width: 900px;margin: 0 auto 20px;}
+#feature .txt {font-size: 12px;color: #999;
+               letter-spacing: 1px;}
+
+/* ===== ABOUT YANKEE CANDLE ===== */
+#about h2 {text-align: center;font-size: 50px;font: normal "돋움";
+           margin-bottom: 50px;}
+/* 상단 설명 텍스트 세트 */
+#about > p {width: 900px;margin: 0 auto 20px;
+            text-align: center;font-size: 20px;
+            line-height: 1.8;color: #555;}
+/* 카드 4개 전체 랩 */
+#about .feature {width: 1200px;margin: 80px auto 0; 
+                }
+/* 카드 정렬 */
+#about .feature ul {width: 100%;height: 450px;display: flex;
+                    justify-content: space-between;
+                    background: rgb(253, 246, 246);object-fit: cover }
+/* 카드 하나 */
+#about .feature ul li {width: 270px;/* ✔ 카드 배경 */
+                       padding: auto ;text-align: center;}
+/* 카드 이미지 */
+#about .feature ul li img {width: 115%;height: 300px;
+                           object-fit: cover;margin-bottom: 30px;
+                           }
+/* 카드 제목 */
+#about .feature ul li strong {display: block;font-size: 16px;
+                              margin-bottom: 12px;}
+/* 카드 설명 */
+#about .feature ul li p {display: block;font-size: 13px;
+                         font-style: bold "서체"color: #666;
+                         line-height: 1.6;margin-bottom: 12px;}
+/* 영어 문구 */
+#about .feature ul li .txt {font-size: 11px;color: #aaa;
+                            letter-spacing: 0.5px;}
+/* ===== INSTAGRAM ===== */
+#instagram {width: 1200px;margin: 120px auto;
+            text-align: center;}
+#instagram h2 {font-size: 22px;margin-bottom: 40px;}
+#instagram .insta_wrap ul {display: grid;
+                           grid-template-columns: repeat(5, 1fr);gap: 15px;}
+#instagram .insta_wrap ul li img {width: 100%;display: block;}
+/* ===== FOOTER ===== */
+#footer {background: #fff;padding: 70px 0;
+        font-size: 12px;color: #777;}
+#footer .footer_inner {width: 1200px;margin: 0 auto;
+                       position: relative;}
+/* 로고 */
+.footer_logo img {width: 150px;margin-bottom: 15px;}
+
+
+
+/* 메뉴 */
+.footer_menu {width: 90%;margin: 1rem auto; text-align: left;padding:1rem 0 ;position: absolute; left: 200px;top: 1px;}
+.footer_menu li {display: inline-block;padding-right: 5px;}
+.footer_menu li a {font-size: 12px;color: #555;}
+.footer_menu li a:hover {text-decoration: underline;font-weight: bold;font-size: 11px;}
+
+.foot1 {width: 35%;}
+.foot1 p img {width: 60px;}
+.foot1 p {margin-bottom: 30px;}
+.foot1list li {color: #828181; font-size: 10px;
+               height: 20px;line-height: 20px;}
+.footlist li:last-child {color: #a2a1a1;margin-top: 20px ;}
+
+
+.
+
+
+/* 주소 */
+.footer_info {font-style: normal;line-height: 1.7;margin-bottom: 15px; position: absolute; left: 200px;}
+/* 카피라이트 */
+.copyright {font-size: 11px;color: #999;position: absolute;right: 0;top: 10px;}
+/* SNS */
+.sns {position: absolute;right: 0;top: 10px;}
+.sns ul {display: flex;}
+.sns ul li {margin-left: 10px;}
+.sns ul li img {width: 30px;}
+
+
+

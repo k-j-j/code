@@ -1,0 +1,74 @@
+@charset "utf-8";
+
+* {box-sizing: border-box;}
+a {text-decoration: none;}
+
+/*매뉴 윗선 + 버튼 호버 색반전*/
+
+#header {width: 100%; height: 180px;}
+.head {width: 100%;}
+.head h1 {width: 300px; margin: 0 auto; padding: 30px 0px 20px 0px;}
+#menu {width:100%; height: 40px; padding: 20px; border-top: 1px solid gray; }
+#menu ul {width: 70%; margin:0 auto; display: flex;}
+#menu li {width: 25%; text-align: center; height: 18px; line-height: 16px;}
+a {color:black;}
+
+
+.banner1 img {width: 100%;}
+
+
+#section {margin:0 auto; width: 100%;}
+#section h2 {font-size: 30px; text-align: center; font-weight: 400; color: #000; margin: 90px 0 50px 0;}
+
+.list1 {width: 90%; margin:0 auto;}
+.list1 img {width:90%;}
+.list1 ul {text-align: center; display: flex; flex-wrap: wrap; justify-content: space-between;}
+.list1 ul li {width: 24%; border: 1px solid black; padding-top: 20px;}
+.list1 ul li:last-child {margin-left: 0px;}
+.list1 ul li span {display: block; font: 14px 1.6 "돋음"; color: gray; margin-bottom: 10px;}
+
+.list1 ul li span:nth-child(2) {margin-top: 20px;}
+.list1 ul li span:nth-child(4) {color: black; font-size: 24px; font-weight: bold;}
+.list1 ul li span a {display: block; width: 80%; height: 50px; padding: 10px; margin:20px auto; border: 1px solid gray; border-radius: 50px; background-color:#fff gray;}
+.list1 ul li span a:hover {background-color:gray; color: #fff;}
+
+
+
+.article1 h3 {width: 50%; text-align: center; margin:200px auto 50px auto; font-size: 50px; font-weight: 400;}
+.article1 p {width: 60%; text-align:center; margin: 60px auto 50px auto; font: 18px "돋음"; line-height:1.8;}
+
+.list2 {width: 100%; margin: 100px auto; background-color:#faf5f2;}
+.list2 img {width:100%;}
+.list2 ul {text-align: center; display: flex; flex-wrap: wrap; justify-content: space-between;}
+.list2 ul li {width: 25%;}
+.list2 ul li span {display: block;}
+
+.list2 ul li span:nth-child(2) {width: 80%; margin:30px auto 10px auto; font-size: 20px; font-weight: 600;}
+.list2 ul li span:nth-child(3) {width: 80%; margin:30px auto 20px auto; font-size: 16px; line-height: 1.8;} 
+.list2 ul li span:nth-child(4) {width: 80%; margin:auto; color:#dddddd; font-size: 16px; margin-bottom: 30px;}
+
+
+
+.list3 {width: 85%; height: 100%; margin:0 auto 200px;}
+.list3 img {width:100%;}
+.list3 ul {display: flex; flex-wrap: wrap; justify-content: space-between;}
+.list3 ul li {width: 19.5%; height:49%;}
+
+
+
+footer {width: 90%; margin:0 auto; display: flex;}
+
+footer .foot1 img {width: 80%;}
+footer .foot1 {width: 15%; height: 200px;}
+
+footer .foot2 {width: 60%; color:#ddd;}
+footer .foot2 .list4 {display: flex;}
+footer .foot2 .list4 a {color:#888;}
+footer .foot2 .list4 li {border-right:2px solid #888; line-height: 16px; padding:0 15px; margin-bottom: 20px;}
+footer .foot2 .list4 li:first-child {border-left:2px solid #888;}
+footer .foot2 .list5 {font-size: 14px; line-height: 2;}
+
+footer .foot3 {width: 25%;}
+footer .foot3 ul {width: 80%; display: flex; flex-wrap: wrap;}
+footer .foot3 ul li {width: 25%; padding: 10px;}
+footer .foot3 ul li img {width: 40px;}

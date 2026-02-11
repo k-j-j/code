@@ -1,0 +1,53 @@
+@charset "utf-8";
+
+* {box-sizing: border-box;}
+a{text-decoration: none;}
+#header{width:100%;}
+.head{align-items: center;margin:6rem auto 4rem;width:40%;}
+#header h1 img{width:100%;}
+
+#menu {width:100%;}
+#menu ul {display: flex;}
+#menu li {margin:2rem auto 3rem;}
+#menu a{font-size:40px;color:#000;}
+
+.ban img{width:100%;}
+
+#best {width:100%;}
+#best h2{margin:4rem 0;font-size:50px;text-align: center;}
+.best1{width:80%;display: flex;margin:0 auto;justify-content: space-between;}
+
+.thum{border:1px solid #000;text-align: center;}
+.thum li img{width: 350px;}
+.thum li {margin:2rem 0 1rem;}
+
+.thum span{display: flex;justify-content: center;}
+.category{font-size:25px;color:#686868;}
+.thum ul span{font-size:30px;margin: 1rem 0;font-weight: bold;}
+.thum li.go {border:1px solid #686868; border-radius: 30px;}
+.thum li a{font-size:25px;color:#686868;font-weight: bold;}
+.thum li a:hover{color:#fff;background: #686868;}
+
+h3{margin:5rem auto 5rem; font-size:60px; text-align: center;}
+.article li {width:80%;font-size:30px;text-align: center;color:#686868; margin:5rem auto;}
+
+.card{display: flex;width: 90%;}
+
+.card li .card{font-weight: bold;}
+.card span{display: flex;justify-content: center;margin:2rem auto;text-align: center;}
+
+
+.card2{font-size:30px;font-weight: bold;}
+.card3{font-size:20px;}
+.card4{font-size:18px;color:#999999;}
+
+.insta{width:80%;margin:0 auto;}
+.insta1 {width:100%;}
+.insta1 ul{display: flex;flex-wrap: wrap;}
+
+#footer{width:80%;margin:5rem auto;}
+.flogo img{width:40%;}
+.flogo {display: inline-flex;}
+.flogo ul{display: flex;}
+
+/* 더 이상 모르겠습니다 기억이 안나요*/

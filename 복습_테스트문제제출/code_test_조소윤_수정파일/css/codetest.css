@@ -1,0 +1,56 @@
+@charset "utf-8";
+
+* {box-sizing: border-box;}
+
+header{width: 100%; margin: 0 auto;}
+header h1{text-align: center;margin: 50px 0;}
+
+#menu{width: 100%;border-top: 1px solid #c2c2c2;}
+#menu ul{display: flex;justify-content:space-between; width: 70%;margin: 0 auto;}
+/* #menu ul li를 추가해 수정했습니다. */
+#menu ul li{width: 20%; text-align: center;}
+#menu ul li a{text-decoration: none;color: #000;font-weight: bold;display: block;padding: 20px 0}
+
+.banner img{width: 100%;}
+
+#best_product{width: 100%; margin: 100px 0;}
+#best_product h1{text-align: center;margin-bottom: 30px;}
+#best_product .best_box{display: flex; gap: 10px;width: 85%;margin: 0 auto;}
+#best_product .best_box li{border: 1px solid #cacaca;text-align: center;padding:10px;width: 100%;}
+#best_product .best_box li span{font-size: 0.8rem;}
+#best_product .best_box li p{font-size: 0.8rem;margin: 10px 0;}
+#best_product .best_box li .price{font-weight: bold;font-size: 1.4rem;}
+#best_product .best_box li img{display: block;width: 100%;margin-bottom: 20px;}
+#best_product .best_box li button{border:1px solid  #c2c2c2; border-radius: 100px; padding: 15px 30px;color: #c2c2c2;background: white;font-weight: bold;margin: 15px 0;width: 80%;}
+#best_product .best_box li button:hover{background: #b9b9b9;color: white; transition: 0.5s;}
+
+.about{margin-bottom: 120px;}
+.about h1{text-align: center;margin-bottom: 60px;font-size: 2.3rem;}
+.about p{text-align: center;font-size: 1.2rem; color:#7a7a7a;line-height: 40px;}
+
+.scent{display: flex;}
+.scent li{width: 25%;background: #f5ebeb;}
+.scent li img{width: 100%;}
+.scent li p{text-align: center;margin: 10px 0;padding: 10px;}
+.bold{font-weight: bold;font-size: 1.1rem;}
+.normal{font-size: 0.8rem;}
+.gray{font-size: 0.7rem; color: #adadad;}
+
+#insta{width: 100%;}
+#insta h1{text-align: center;margin: 100px 0 60px;}
+#insta ul{display: flex;flex-wrap: wrap;justify-content: center;gap: 10px;width: 90%; margin: 0 auto;}
+#insta ul li{width: 19%;}
+#insta ul li img{width: 100%;}
+
+footer{display: flex; justify-content: space-between;padding: 0 8%;margin: 100px 0 70px;}
+footer h1 img{width: 120px; margin-right: 50px;}
+footer .foot{margin-right:auto;}
+footer .foot p{font-size: 0.7rem;color: #adadad;}
+footer .foot ul{display: flex;margin-bottom: 10px;}
+footer .foot ul li{border-right: 2px solid #888888;line-height: 10px;padding:0 10px;}
+footer .foot ul li:first-child{border-left: 2px solid #888888 ;}
+footer .foot ul li a{text-decoration: none;font-size: 0.9rem; font-weight: bold; color: #888888;}
+small{margin-top: 10px;}
+footer .foot p{padding: 5px 0;}
+footer .sns{display: flex;}
+footer .sns img{width: 30px;height: 30px;margin-left: 10px;}

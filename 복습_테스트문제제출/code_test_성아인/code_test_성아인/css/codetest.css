@@ -1,0 +1,65 @@
+@charset "utf-8";
+
+* {box-sizing: border-box;text-decoration: none;}
+#header{width: 100%;}
+.head{display: flex;}
+h1{margin: 100px auto;}
+h1 img{width: 90%;display: inline-block;height: 100px;line-height: 100px; }
+#menu{width: 100%;margin-top: 2rem ;justify-content: center; text-align: center;width: 100%;margin: 30px 0; border-top: 2px solid gray ;line-height: 130px; height: 130px;}
+#menu ul{display: flex;display: inline-block;align-items: center;}
+#menu ul li{display: inline-block;margin-right: 50px;}
+#menu a{font-size: 40px;color: black;}
+#menu a:first-child{width: 25%;}
+#menu a:last-child{width: 25%;}
+
+#section{width: 100%;}
+#section h2{margin-top: 100px;margin-bottom: 80px;font-size: 30px;text-align: center;}
+.list{width: 80%;}
+.list ul{display: flex;text-align: center;justify-content:center ;}
+.list ul li{margin-right: 20px;padding: 40px;line-height: 50px; }
+.list ul li:first-child{border: 1px solid; color: gray;}
+.list ul li:nth-child(2){border: 1px solid; color: gray;}
+.list ul li:nth-child(3){border: 1px solid;color: gray;}
+.list ul li:last-child{border: 1px solid;color: gray;}
+.list a{font-size: 20px;display: block; color: gray;}
+.list ul li a .price{color: black; font-weight: bold;font-size: 30px;}
+.list ul li a .button{border: 1px solid gray ;padding: 10px; font-weight: bold; border-radius: 30px;}
+.list ul li a .button:hover{color: white;background: gray;}
+
+
+#article h2{font-size: 40px;text-align: center;}
+#article p {text-align: center;color: lightslategray;font-size: 20px;}
+#article .a1 {text-align: center;margin: 30px;}
+
+#banner{width: 100%;margin-top: 200px;}
+#banner ul{display: flex;}
+#banner ul li{text-align: center;}
+#banner p{font-size: 20px;margin: 30px;}
+#banner .p1{font-weight: bold; }
+#banner .p2{color: lightgray;font-size: 15px;}
+
+#insta{width: 100%;margin: 2rem auto; }
+#insta ul {width: 90%;  display: flex; flex-wrap: wrap;justify-content: center;}
+#insta ul li{margin-right: 10px;}
+#insta ul li a{width: 80%;}
+#insta ul li:first-child{margin-left: 30px;}
+#insta ul li:nth-child(5){margin-right: 30px;}
+#insta ul li:nth-child(6){margin-left: 30px;}
+#insta ul li:last-child{margin-right: 30px;}
+
+#footer{width: 100%;display: flex;justify-content: space-between;margin: 100px auto;}
+.footbox{display: flex;justify-content: space-between;width: 30%;}
+.foot1{margin: 0 2rem;width: 20 %;}
+.foot2{margin: 0 2rem; width: 60%;}
+.foot3{margin: 0 2rem; width: 20%;}
+.foot2 ul {display: flex;}
+.foot2 ul li a{font-size: 15px; padding-left:30px; padding-right: 30 px;margin-left: 0;}
+.foot2 .f1 a{margin-right: 30px;}
+.foot2 ul{display: flex;flex-wrap: wrap;}
+.f1 li a { color: gray;font-weight: bold;border-left: 3px solid gray;}
+.f1 .ff {border-right: 3px solid gray;}
+.f2{color:lightslategray; line-height: 30px;margin-top: 30px;}
+.f3{color: lightslategray;margin-top: 40px;}
+.foot3 ul{display: flex;}
+.foot3 ul li{margin: 0 15px;}
+.foot3 img{width:50px;}
